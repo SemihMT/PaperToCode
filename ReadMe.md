@@ -1,6 +1,8 @@
 # Papers To Code
 A series about learning and implementing interesting stuff from research/articles
 
+Progress is streamed live on https://www.youtube.com/@axiomium
+
 ## Ep1: Conway's Game of Life
 For Ep1 I wanted to tackle Conway's Game of Life, I have never programmed a cellular automaton before.
 
