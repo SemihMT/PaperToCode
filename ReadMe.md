@@ -39,11 +39,16 @@ The rules to apply to achieve Conway's game of life are as follows:
 Last stream we implemented a basic SDL3 app that runs Conway's Game of Life. But our code is leaving a lot to be desired. Some things I would like to improve before continuing:
 1. Our simulation is tied to the framerate, which we tried to slow down with a hard coded delay
 2. We can't step through the simulation one generation at a time
-We'll fix these issues by following a popular game programming pattern called the "game loop". The game loop patern, in its simplest form, will allow us to designate specific functions that will:
+
+We'll fix these issues by following a popular game programming pattern called the "game loop". The game loop pattern, in its simplest form, will allow us to designate specific functions that will:
+
     - Update every frame
     - Update every tick (we define what a tick is)
     - Render the frame
+
 For our purposes, we can make our tick length a variable that can be controlled at runtime. This way we can speed up or slow down the simulation with a key press.
+
+
 3. The initial state of the grid is hard coded
 4. The grid logic can be abstracted and cleaned up
 
